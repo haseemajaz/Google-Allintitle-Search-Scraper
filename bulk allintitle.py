@@ -5,8 +5,8 @@ import pandas as pd
 
 
 # Define your Google API key and Custom Search Engine ID here
-GOOGLE_API_KEY = "YOUR_API_KEY"
-CSE_ID = "YOUR_CSE_ID"
+GOOGLE_API_KEY = os.environ.get("GOOGLE_API_KEY", "YOUR_API_KEY")
+CSE_ID = os.environ.get("CSE_ID", "YOUR_CSE_ID")
 
 
 # Maximum number of requests per minute to stay within Google's limits
@@ -81,7 +81,7 @@ def search_allintitle_with_retry(keyword, df, row_index):
 
 if __name__ == "__main__":
     # Prompt the user for the input file path
-    input_file_path = input("Enter the path of the TXT file containing keywords: ")
+    input_file_path = os.environ.get("KEYWORDS_FILE") or input("Enter the path of the TXT file containing keywords: ")
 
     # Read keywords from the input file
     with open(input_file_path, 'r') as file:
