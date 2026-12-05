@@ -1,0 +1,2 @@
+{"run":[{"method":"shell.run","params":{"message":["pip install requests pandas openpyxl"],"venv":"env"}}]}
+
