@@ -1,4 +1,5 @@
 # Google-Allintitle-Search-Scraper
+[![Install with Pinokio](https://badges.pinokio.co/install.svg)](https://pinokio.co/resolve?url=https://github.com/haseemajaz/Google-Allintitle-Search-Scraper)
 This Python script allows you to scrape Google search results using the "allintitle:" operator. It retrieves the total number of search results for a list of keywords and saves the results to an Excel file for further analysis. This can be especially useful for SEO professionals, marketers, or anyone interested in monitoring keyword competition.
 
 **Features**
@@ -32,7 +33,7 @@ Create a text file (e.g., keywords.txt) containing the list of keywords you want
 **Step 5:** Run the Script
 Execute the script by running the following command in your terminal:
 
-_**python google_allintitle_scraper.py**_
+_**python bulk allintitle.py**_
 
 The script will prompt you to enter the path to the input file (e.g., keywords.txt). After entering the path, it will start scraping Google search results for each keyword.
 
